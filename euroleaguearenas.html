@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EuroLeague Arenas</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #ffffff;
+    background: url('basketball_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+header {
+    background: rgba(0,0,0,0.75);
+    padding: 40px;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    border-bottom: 3px solid #ff8c00;
+    letter-spacing: 2px;
+}
+
+.section {
+    background: rgba(0,0,0,0.65);
+    padding: 35px;
+    margin: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #ff8c00;
+}
+
+h2, h3 {
+    color: #ff8c00;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.grid img {
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 80px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.95);
+}
+
+.modal-content {
+    position: relative;
+    margin: auto;
+    width: 90%;
+    max-width: 1100px;
+}
+
+.mySlides {
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    color: white;
+    font-size: 28px;
+    user-select: none;
+}
+
+.next { right: 0; }
+
+.caption-container {
+    text-align: center;
+    padding: 15px;
+    font-size: 1.2rem;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    border-top: 3px solid #ff8c00;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🏀 EUROLEAGUE ARENAS</header>
+
+<nav style="background: rgba(0,0,0,0.8); padding: 15px; text-align: center; border-bottom: 3px solid #ff8c00; font-size: 1.2rem;">
+<a href="arxikh.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">Home</a> |
+<a href="NBA.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA</a> |
+<a href="Euroleague.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague</a> |
+<a href="NBAteams.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA Teams</a> |
+<a href="Euroleagueteams.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague Teams</a> |
+<a href="bclegends.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA Legends</a> |
+<a href="EuroleagueLegends.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague Legends</a> |
+<a href="memories.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA Arenas</a>|
+<a href="euroleaguearenas.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague Arenas</a>
+</nav>
+
+<div class="section">
+<h2>EuroLeague Arenas by Country</h2>
+
+<h3> Greece</h3>
+<div class="grid">
+<img src="imgs/oaka.webp" onclick="openModal(1)" alt="OAKA — Panathinaikos">
+<img src="imgs/sef.jpeg" onclick="openModal(2)" alt="Peace and Friendship Stadium — Olympiacos">
+</div>
+
+<h3> Spain</h3>
+<div class="grid">
+<img src="imgs/real_madrid_arena.webp" onclick="openModal(3)" alt="WiZink Center — Real Madrid">
+<img src="imgs/palau_blaugrana.jpg" onclick="openModal(4)" alt="Palau Blaugrana — FC Barcelona">
+<img src="imgs/buesa_arena.jpg" onclick="openModal(5)" alt="Fernando Buesa Arena — Baskonia">
+<img src="imgs/la_fonteta.jpg" onclick="openModal(6)" alt="La Fonteta — Valencia Basket">
+</div>
+
+<h3> Turkey</h3>
+<div class="grid">
+<img src="imgs/ulker_sports_arena.jpg" onclick="openModal(7)" alt="Ülker Sports Arena — Fenerbahçe">
+<img src="imgs/sinan_erdem_dome.jpg" onclick="openModal(8)" alt="Sinan Erdem Dome — Anadolu Efes">
+</div>
+
+<h3> Italy</h3>
+<div class="grid">
+<img src="imgs/mediolanum_forum.webp" onclick="openModal(9)" alt="Mediolanum Forum — Olimpia Milano">
+<img src="imgs/virtus_arena.jpg" onclick="openModal(10)" alt="Virtus Segafredo Arena — Virtus Bologna">
+</div>
+
+<h3> Germany</h3>
+<div class="grid">
+<img src="imgs/bmw_park.webp" onclick="openModal(11)" alt="BMW Park — Bayern Munich">
+</div>
+
+<h3> Lithuania</h3>
+<div class="grid">
+<img src="imgs/zalgirio_arena.jpg" onclick="openModal(12)" alt="Žalgirio Arena — Žalgiris Kaunas">
+</div>
+
+<h3> Serbia</h3>
+<div class="grid">
+<img src="imgs/stark_arena.webp" onclick="openModal(13)" alt="Štark Arena — Partizan">
+</div>
+
+<h3> Israel</h3>
+<div class="grid">
+<img src="imgs/menora_mivtachim.jpg" onclick="openModal(14)" alt="Menora Mivtachim Arena — Maccabi Tel Aviv">
+</div>
+
+<h3> France</h3>
+<div class="grid">
+<img src="imgs/salle_gaston_medecin.jpg" onclick="openModal(15)" alt="Salle Gaston Médecin — AS Monaco">
+<img src="imgs/adidas_arena.jpg" onclick="openModal(16)" alt="Adidas Arena — Paris Basketball">
+<img src="imgs/astroballe.webp" onclick="openModal(17)" alt="Astroballe — LDLC ASVEL Villeurbanne">
+</div>
+
+<h3> Russia</h3>
+<div class="grid">
+<img src="imgs/megaport_arena.webp" onclick="openModal(18)" alt="Megasport Arena — CSKA Moscow">
+</div>
+</div>
+
+<div id="myModal" class="modal">
+<span class="close" onclick="closeModal()">&times;</span>
+<div class="modal-content">
+
+<div class="mySlides"><img src="imgs/oaka.webp" alt="OAKA — Panathinaikos"></div>
+<div class="mySlides"><img src="imgs/sef.jpeg" alt="Peace and Friendship Stadium — Olympiacos"></div>
+<div class="mySlides"><img src="imgs/real_madrid_arena.webp" alt="WiZink Center — Real Madrid"></div>
+<div class="mySlides"><img src="imgs/palau_blaugrana.jpg" alt="Palau Blaugrana — FC Barcelona"></div>
+<div class="mySlides"><img src="imgs/buesa_arena.jpg" alt="Fernando Buesa Arena — Baskonia"></div>
+<div class="mySlides"><img src="imgs/la_fonteta.jpg" alt="La Fonteta — Valencia Basket"></div>
+<div class="mySlides"><img src="imgs/ulker_sports_arena.jpg" alt="Ülker Sports Arena — Fenerbahçe"></div>
+<div class="mySlides"><img src="imgs/sinan_erdem_dome.jpg" alt="Sinan Erdem Dome — Anadolu Efes"></div>
+<div class="mySlides"><img src="imgs/mediolanum_forum.webp" alt="Mediolanum Forum — Olimpia Milano"></div>
+<div class="mySlides"><img src="imgs/virtus_arena.jpg" alt="Virtus Segafredo Arena — Virtus Bologna"></div>
+<div class="mySlides"><img src="imgs/bmw_park.webp" alt="BMW Park — Bayern Munich"></div>
+<div class="mySlides"><img src="imgs/zalgirio_arena.jpg" alt="Žalgirio Arena — Žalgiris Kaunas"></div>
+<div class="mySlides"><img src="imgs/stark_arena.webp" alt="Štark Arena — Partizan"></div>
+<div class="mySlides"><img src="imgs/menora_mivtachim.jpg" alt="Menora Mivtachim Arena — Maccabi Tel Aviv"></div>
+<div class="mySlides"><img src="imgs/salle_gaston_medecin.jpg" alt="Salle Gaston Médecin — AS Monaco"></div>
+<div class="mySlides"><img src="imgs/adidas_arena.jpg" alt="Adidas Arena — Paris Basketball"></div>
+<div class="mySlides"><img src="imgs/astroballe.webp" alt="Astroballe — LDLC ASVEL Villeurbanne"></div>
+<div class="mySlides"><img src="imgs/megaport_arena.webp" alt="Megasport Arena — CSKA Moscow"></div>
+
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+<div class="caption-container">
+<p id="caption"></p>
+</div>
+
+</div>
+</div>
+
+<script>
+let slideIndex = 1;
+
+function openModal(n) {
+    document.getElementById("myModal").style.display = "block";
+    showSlides(slideIndex = n);
+}
+
+function closeModal() {
+    document.getElementById("myModal").style.display = "none";
+}
+
+function plusSlides(n) {
+    showSlides(slideIndex += n);
+}
+
+function showSlides(n) {
+    let slides = document.getElementsByClassName("mySlides");
+    let captionText = document.getElementById("caption");
+
+    if (n > slides.length) slideIndex = 1;
+    if (n < 1) slideIndex = slides.length;
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    slides[slideIndex - 1].style.display = "block";
+    captionText.innerHTML = slides[slideIndex - 1].querySelector("img").alt;
+}
+</script>
+
+<footer>
+ © 2025-2026 Basketball Universe. Made by Gina — EuroLeague Arenas 🏀
+</footer>
+
+</body>
+</html>

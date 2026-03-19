@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBA Arenas</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #ffffff;
+    background: url('basketball_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+header {
+    background: rgba(0,0,0,0.75);
+    padding: 40px;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    border-bottom: 3px solid #ff8c00;
+    letter-spacing: 2px;
+}
+
+.section {
+    background: rgba(0,0,0,0.65);
+    padding: 35px;
+    margin: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #ff8c00;
+}
+
+h2, h3 {
+    color: #ff8c00;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.grid img {
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+
+/* LIGHTBOX */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 80px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.95);
+}
+
+.modal-content {
+    position: relative;
+    margin: auto;
+    width: 90%;
+    max-width: 1100px;
+}
+
+.mySlides {
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    color: white;
+    font-size: 28px;
+    user-select: none;
+}
+
+.next { right: 0; }
+
+.caption-container {
+    text-align: center;
+    padding: 15px;
+    font-size: 1.2rem;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    border-top: 3px solid #ff8c00;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🏀 NBA ARENAS</header>
+
+<nav style="background: rgba(0,0,0,0.8); padding: 15px; text-align: center; border-bottom: 3px solid #ff8c00; font-size: 1.2rem;">
+<a href="arxikh.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">Home</a> |
+<a href="NBA.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA</a> |
+<a href="Euroleague.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague</a> |
+<a href="NBAteams.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA Teams</a> |
+<a href="Euroleagueteams.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague Teams</a> |
+<a href="bclegends.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA Legends</a> |
+<a href="EuroleagueLegends.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague Legends</a> |
+<a href="memories.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">NBA Arenas</a>|
+<a href="euroleaguearenas.html" style="color:#ff8c00; margin:0 15px; text-decoration:none;">EuroLeague Arenas</a>
+</nav>
+
+<!-- EAST -->
+<div class="section">
+<h2>Eastern Conference</h2>
+
+<h3>Atlantic Division</h3>
+<div class="grid">
+<img src="imgs/celtics.jpg" onclick="openModal(1)" alt="TD Garden — Boston Celtics">
+<img src="imgs/nets.jpg" onclick="openModal(2)" alt="Barclays Center — Brooklyn Nets">
+<img src="imgs/knicks.jpg" onclick="openModal(3)" alt="Madison Square Garden — New York Knicks">
+<img src="imgs/76ers.jpg" onclick="openModal(4)" alt="Wells Fargo Center — Philadelphia 76ers">
+<img src="imgs/raptors.jpg" onclick="openModal(5)" alt="Scotiabank Arena — Toronto Raptors">
+</div>
+
+<h3>Central Division</h3>
+<div class="grid">
+<img src="imgs/bulls.jpg" onclick="openModal(6)" alt="United Center — Chicago Bulls">
+<img src="imgs/cavs.jpg" onclick="openModal(7)" alt="Rocket Mortgage FieldHouse — Cleveland Cavaliers">
+<img src="imgs/pistons.jpg" onclick="openModal(8)" alt="Little Caesars Arena — Detroit Pistons">
+<img src="imgs/pacers.jpg" onclick="openModal(9)" alt="Gainbridge Fieldhouse — Indiana Pacers">
+<img src="imgs/bucks.jpg" onclick="openModal(10)" alt="Fiserv Forum — Milwaukee Bucks">
+</div>
+
+<h3>Southeast Division</h3>
+<div class="grid">
+<img src="imgs/hawks.webp" onclick="openModal(11)" alt="State Farm Arena — Atlanta Hawks">
+<img src="imgs/hornets.jpg" onclick="openModal(12)" alt="Spectrum Center — Charlotte Hornets">
+<img src="imgs/heat.webp" onclick="openModal(13)" alt="Kaseya Center — Miami Heat">
+<img src="imgs/magic.jpg" onclick="openModal(14)" alt="Kia Center — Orlando Magic">
+<img src="imgs/wizards.jfif" onclick="openModal(15)" alt="Capital One Arena — Washington Wizards">
+</div>
+</div>
+
+<!-- WEST -->
+<div class="section">
+<h2>Western Conference</h2>
+
+<h3>Northwest Division</h3>
+<div class="grid">
+<img src="imgs/nuggets.jpg" onclick="openModal(16)" alt="Ball Arena — Denver Nuggets">
+<img src="imgs/timberwolves.jfif" onclick="openModal(17)" alt="Target Center — Minnesota Timberwolves">
+<img src="imgs/thunder.webp" onclick="openModal(18)" alt="Paycom Center — Oklahoma City Thunder">
+<img src="imgs/blazers.jpg" onclick="openModal(19)" alt="Moda Center — Portland Trail Blazers">
+<img src="imgs/jazz.jfif" onclick="openModal(20)" alt="Delta Center — Utah Jazz">
+</div>
+
+<h3>Pacific Division</h3>
+<div class="grid">
+<img src="imgs/warriors.gif" onclick="openModal(21)" alt="Chase Center — Golden State Warriors">
+<img src="imgs/clippers.jpg" onclick="openModal(22)" alt="Intuit Dome — LA Clippers">
+<img src="imgs/lakers.jfif" onclick="openModal(23)" alt="Crypto.com Arena — LA Lakers">
+<img src="imgs/suns.jfif" onclick="openModal(24)" alt="Footprint Center — Phoenix Suns">
+<img src="imgs/kings.webp" onclick="openModal(25)" alt="Golden 1 Center — Sacramento Kings">
+</div>
+
+<h3>Southwest Division</h3>
+<div class="grid">
+<img src="imgs/mavericks.jfif" onclick="openModal(26)" alt="American Airlines Center — Dallas Mavericks">
+<img src="imgs/rockets.webp" onclick="openModal(27)" alt="Toyota Center — Houston Rockets">
+<img src="imgs/grizzlies.jpg" onclick="openModal(28)" alt="FedExForum — Memphis Grizzlies">
+<img src="imgs/pelicans.webp" onclick="openModal(29)" alt="Smoothie King Center — New Orleans Pelicans">
+<img src="imgs/spurs.jfif" onclick="openModal(30)" alt="Frost Bank Center — San Antonio Spurs">
+</div>
+</div>
+
+<!-- MODAL -->
+<div id="myModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+
+  <div class="modal-content">
+
+    <!-- SLIDES -->
+    <div class="mySlides"><img src="imgs/celtics.jpg" alt="TD Garden — Boston Celtics"></div>
+    <div class="mySlides"><img src="imgs/nets.jpg" alt="Barclays Center — Brooklyn Nets"></div>
+    <div class="mySlides"><img src="imgs/knicks.jpg" alt="Madison Square Garden — New York Knicks"></div>
+    <div class="mySlides"><img src="imgs/76ers.jpg" alt="Wells Fargo Center — Philadelphia 76ers"></div>
+    <div class="mySlides"><img src="imgs/raptors.jpg" alt="Scotiabank Arena — Toronto Raptors"></div>
+
+    <div class="mySlides"><img src="imgs/bulls.jpg" alt="United Center — Chicago Bulls"></div>
+    <div class="mySlides"><img src="imgs/cavs.jpg" alt="Rocket Mortgage FieldHouse — Cleveland Cavaliers"></div>
+    <div class="mySlides"><img src="imgs/pistons.jpg" alt="Little Caesars Arena — Detroit Pistons"></div>
+    <div class="mySlides"><img src="imgs/pacers.jpg" alt="Gainbridge Fieldhouse — Indiana Pacers"></div>
+    <div class="mySlides"><img src="imgs/bucks.jpg" alt="Fiserv Forum — Milwaukee Bucks"></div>
+
+    <div class="mySlides"><img src="imgs/hawks.webp" alt="State Farm Arena — Atlanta Hawks"></div>
+    <div class="mySlides"><img src="imgs/hornets.jpg" alt="Spectrum Center — Charlotte Hornets"></div>
+    <div class="mySlides"><img src="imgs/heat.webp" alt="Kaseya Center — Miami Heat"></div>
+    <div class="mySlides"><img src="imgs/magic.jpg" alt="Kia Center — Orlando Magic"></div>
+    <div class="mySlides"><img src="imgs/wizards.jfif" alt="Capital One Arena — Washington Wizards"></div>
+
+    <div class="mySlides"><img src="imgs/nuggets.jpg" alt="Ball Arena — Denver Nuggets"></div>
+    <div class="mySlides"><img src="imgs/timberwolves.jfif" alt="Target Center — Minnesota Timberwolves"></div>
+    <div class="mySlides"><img src="imgs/thunder.webp" alt="Paycom Center — OKC Thunder"></div>
+    <div class="mySlides"><img src="imgs/blazers.jpg" alt="Moda Center — Portland Trail Blazers"></div>
+    <div class="mySlides"><img src="imgs/jazz.jfif" alt="Delta Center — Utah Jazz"></div>
+
+    <div class="mySlides"><img src="imgs/warriors.gif" alt="Chase Center — Golden State Warriors"></div>
+    <div class="mySlides"><img src="imgs/clippers.jpg" alt="Intuit Dome — LA Clippers"></div>
+    <div class="mySlides"><img src="imgs/lakers.jfif" alt="Crypto.com Arena — LA Lakers"></div>
+    <div class="mySlides"><img src="imgs/suns.jfif" alt="Footprint Center — Phoenix Suns"></div>
+    <div class="mySlides"><img src="imgs/kings.webp" alt="Golden 1 Center — Sacramento Kings"></div>
+
+    <div class="mySlides"><img src="imgs/mavericks.jfif" alt="American Airlines Center — Dallas Mavericks"></div>
+    <div class="mySlides"><img src="imgs/rockets.webp" alt="Toyota Center — Houston Rockets"></div>
+    <div class="mySlides"><img src="imgs/grizzlies.jpg" alt="FedExForum — Memphis Grizzlies"></div>
+    <div class="mySlides"><img src="imgs/pelicans.webp" alt="Smoothie King Center — New Orleans Pelicans"></div>
+    <div class="mySlides"><img src="imgs/spurs.jfif" alt="Frost Bank Center — San Antonio Spurs"></div>
+
+    <!-- ARROWS -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+    <!-- CAPTION -->
+    <div class="caption-container">
+      <p id="caption"></p>
+    </div>
+
+  </div>
+</div>
+
+
+<script>
+let slideIndex = 1;
+
+function openModal(n) {
+    document.getElementById("myModal").style.display = "block";
+    showSlides(slideIndex = n);
+}
+
+function closeModal() {
+    document.getElementById("myModal").style.display = "none";
+}
+
+function plusSlides(n) {
+    showSlides(slideIndex += n);
+}
+
+function showSlides(n) {
+    let slides = document.getElementsByClassName("mySlides");
+    let captionText = document.getElementById("caption");
+
+    if (n > slides.length) slideIndex = 1;
+    if (n < 1) slideIndex = slides.length;
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    slides[slideIndex - 1].style.display = "block";
+    captionText.innerHTML = slides[slideIndex - 1].querySelector("img").alt;
+}
+</script>
+
+</div>
+</div>
+
+<footer>
+ © 2025-2026 Basketball Universe. Made by Gina — NBA Arenas 🏀
+
+</footer>
+
+</body>
+</html>
